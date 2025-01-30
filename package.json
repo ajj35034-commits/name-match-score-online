@@ -1,0 +1,12 @@
+{
+  "name": "name-match-score-online",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Compare the name on an ID document with the name someone typed. Handles accents, word order, initials and missing middle names.",
+  "scripts": {
+    "test": "node --test",
+    "start": "python -m http.server 8000"
+  },
+  "license": "MIT"
+}
