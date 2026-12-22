@@ -1,0 +1,8 @@
+name: developer-spotlight
+on:
+  workflow_dispatch:
+jobs:
+  spotlight:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: OpenSourceAds/developer-spotlight@main
